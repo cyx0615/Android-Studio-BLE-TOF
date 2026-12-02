@@ -5,6 +5,7 @@
     <uses-permission android:name="android.permission.BLUETOOTH" />
     <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
     <!-- 安卓11及以下需要位置权限，12+不需要 -->
     <uses-permission
         android:name="android.permission.ACCESS_FINE_LOCATION"
